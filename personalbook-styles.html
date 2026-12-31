@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>记账配色方案预览</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", "PingFang SC", sans-serif; padding: 24px; background: #eef1f5; }
+  h2 { margin: 24px 0 12px; font-size: 18px; color: #333; }
+  .phone { width: 380px; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.12); display: inline-block; vertical-align: top; margin: 0 20px 20px 0; }
+  .topbar { padding: 14px 18px; font-weight: 600; font-size: 15px; }
+  .summary { margin: 14px 16px; padding: 16px; border-radius: 12px; }
+  .summary .label { font-size: 12px; opacity: .7; }
+  .summary .amount { font-size: 28px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .summary .row { display: flex; justify-content: space-between; margin-top: 12px; font-size: 13px; }
+  .list { padding: 0 16px 16px; }
+  .item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid; font-size: 14px; }
+  .item:last-child { border-bottom: none; }
+  .item .cat { display: flex; align-items: center; gap: 8px; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .amt { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .btn { margin: 0 16px 16px; padding: 12px; border-radius: 10px; text-align: center; font-weight: 600; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<h2>方案一：清爽蓝绿（推荐）</h2>
+<div class="phone" style="background:#F7FAFC; color:#1A202C;">
+  <div class="topbar" style="background:#2C7A7B; color:#fff;">我的账本</div>
+  <div class="summary" style="background:#fff; border:1px solid #E2E8F0;">
+    <div class="label" style="color:#718096;">本月结余</div>
+    <div class="amount" style="color:#2C7A7B;">¥ 3,280.50</div>
+    <div class="row">
+      <span style="color:#38A169;">收入 ¥8,000</span>
+      <span style="color:#E53E3E;">支出 ¥4,719.50</span>
+    </div>
+  </div>
+  <div class="list">
+    <div class="item" style="border-color:#E2E8F0;"><span class="cat"><span class="dot" style="background:#38A169;"></span>工资</span><span class="amt" style="color:#38A169;">+8000.00</span></div>
+    <div class="item" style="border-color:#E2E8F0;"><span class="cat"><span class="dot" style="background:#E53E3E;"></span>餐饮</span><span class="amt" style="color:#E53E3E;">-45.50</span></div>
+    <div class="item" style="border-color:#E2E8F0;"><span class="cat"><span class="dot" style="background:#E53E3E;"></span>交通</span><span class="amt" style="color:#E53E3E;">-12.00</span></div>
+    <div class="item" style="border-color:#E2E8F0;"><span class="cat"><span class="dot" style="background:#E53E3E;"></span>购物</span><span class="amt" style="color:#E53E3E;">-268.00</span></div>
+  </div>
+  <div class="btn" style="background:#2C7A7B; color:#fff;">+ 记一笔</div>
+</div>
+
+<h2>方案二：暖调米白</h2>
+<div class="phone" style="background:#FDF6EC; color:#2D3748;">
+  <div class="topbar" style="background:#C05621; color:#fff;">我的账本</div>
+  <div class="summary" style="background:#fff; border:1px solid #E8DDD0;">
+    <div class="label" style="color:#8B7E74;">本月结余</div>
+    <div class="amount" style="color:#C05621;">¥ 3,280.50</div>
+    <div class="row">
+      <span style="color:#2F855A;">收入 ¥8,000</span>
+      <span style="color:#C53030;">支出 ¥4,719.50</span>
+    </div>
+  </div>
+  <div class="list">
+    <div class="item" style="border-color:#E8DDD0;"><span class="cat"><span class="dot" style="background:#2F855A;"></span>工资</span><span class="amt" style="color:#2F855A;">+8000.00</span></div>
+    <div class="item" style="border-color:#E8DDD0;"><span class="cat"><span class="dot" style="background:#C53030;"></span>餐饮</span><span class="amt" style="color:#C53030;">-45.50</span></div>
+    <div class="item" style="border-color:#E8DDD0;"><span class="cat"><span class="dot" style="background:#C53030;"></span>交通</span><span class="amt" style="color:#C53030;">-12.00</span></div>
+    <div class="item" style="border-color:#E8DDD0;"><span class="cat"><span class="dot" style="background:#C53030;"></span>购物</span><span class="amt" style="color:#C53030;">-268.00</span></div>
+  </div>
+  <div class="btn" style="background:#C05621; color:#fff;">+ 记一笔</div>
+</div>
+
+<h2>方案三：深色模式</h2>
+<div class="phone" style="background:#1A202C; color:#F7FAFC;">
+  <div class="topbar" style="background:#2D3748; color:#4FD1C5;">我的账本</div>
+  <div class="summary" style="background:#2D3748; border:1px solid #4A5568;">
+    <div class="label" style="color:#A0AEC0;">本月结余</div>
+    <div class="amount" style="color:#4FD1C5;">¥ 3,280.50</div>
+    <div class="row">
+      <span style="color:#68D391;">收入 ¥8,000</span>
+      <span style="color:#FC8181;">支出 ¥4,719.50</span>
+    </div>
+  </div>
+  <div class="list">
+    <div class="item" style="border-color:#4A5568;"><span class="cat"><span class="dot" style="background:#68D391;"></span>工资</span><span class="amt" style="color:#68D391;">+8000.00</span></div>
+    <div class="item" style="border-color:#4A5568;"><span class="cat"><span class="dot" style="background:#FC8181;"></span>餐饮</span><span class="amt" style="color:#FC8181;">-45.50</span></div>
+    <div class="item" style="border-color:#4A5568;"><span class="cat"><span class="dot" style="background:#FC8181;"></span>交通</span><span class="amt" style="color:#FC8181;">-12.00</span></div>
+    <div class="item" style="border-color:#4A5568;"><span class="cat"><span class="dot" style="background:#FC8181;"></span>购物</span><span class="amt" style="color:#FC8181;">-268.00</span></div>
+  </div>
+  <div class="btn" style="background:#4FD1C5; color:#1A202C;">+ 记一笔</div>
+</div>
+
+</body>
+</html>
